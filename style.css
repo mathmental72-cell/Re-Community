@@ -1,0 +1,223 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background: linear-gradient(to right, #609987, #a30bcd);
+    padding: 1rem;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #b30b0b;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.controls {
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+input[type="file"] {
+    margin-top: 10px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.editor-area {
+    border: 2px dashed #ccc;
+    display: inline-block; /* Canvas ko fit karne ke liye */
+    margin-top: 20px;
+    max-width: 100%;
+}
+
+/* Canvas ka border editor-area se aayega */
+canvas {
+    vertical-align: top; /* Extra space hatane ke liye */
+}
+
+.gallery-container {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    border-top: 1px solid #5d4040;
+    padding-top: 20px;
+}
+
+.gallery-container img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+}
+#addCap {
+    background: linear-gradient(to right, #00ff04, #00aaff); 
+    border: double;
+    border-color: #000000;
+    color: rgb(255, 255, 255);
+    border-radius: 50px;
+    margin-left: -25px;
+}
+
+#addCap:hover {
+    background: linear-gradient(to right, #0ac78b, #a30bcd);
+}
+
+/* "Image Download Karein" button ko style karne ke liye */
+#downloadBtn {
+    background: linear-gradient(to right, #28a745, #20c997); /* Ye green gradient hai */
+    border: none;
+    color: white;
+    border-radius: 50px;
+    margin-left: 50px;
+    border:double;
+    border-color: #000000;
+
+}
+
+/* Jab mouse "Download" button par jaaye (Hover) */
+#downloadBtn:hover {
+    background: linear-gradient(to right, #0ac78b, #a30bcd);
+    
+}
+.text1{
+    font-size: 20px;
+    color: #0ac78b;
+
+
+}        
+
+
+/* ... aapka saara purana code ... */
+
+
+/* 7. Aapka "Real Warriors" Gallery Section */
+/* ... (ye code pehle se hoga) ... */
+.gallery-container img:hover {
+    transform: scale(1.05);
+}
+
+
+/* --- NAYA CODE: Music Button ke liye --- */
+
+.nav-button {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem; /* Thoda chhota */
+    color: #007aff;
+    background-color: #f0f7ff; /* Halka blue background */
+    border: 1px solid #007aff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 20px;
+    transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+    background-color: #007aff;
+    color: white;
+}
+
+/* Jab music 'play' ho (ye JS se control hoga) */
+.nav-button.playing {
+    background-color: #ff453a; /* Laal (Pause) */
+    border-color: #ff453a;
+    color: white;
+}
+
+.nav-button.playing:hover {
+    background-color: #d9362d; /* Darker red */
+}
+
+/* ... (aapka poora purana code) ... */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Is line ko comment kar dein ya hata dein */
+    /* background-color: #f4f7f6; */ 
+    color: #333;
+}
+
+/* --- NAYA VIDEO BACKGROUND STYLE --- */
+#bgVideo {
+    position: fixed; /* Hamesha screen par fix rahe */
+    right: 0;
+    bottom: 0;
+    min-width: 100%;  /* Screen ko poora cover kare */
+    min-height: 100%; /* Screen ko poora cover kare */
+    z-index: -1;     /* Saare content ke PEECHE bhej dein */
+    object-fit: cover; /* Video ko stretch kiye bina fill kare */
+    filter: brightness(0.6); /* Video ko thoda dark karein taaki upar likha text saaf dikhe */
+}
+/* --- END NAYA CODE --- */
+
+/* --- NAYA STYLE: Music Button ke liye (Bottom-Right) --- */
+
+.nav-button {
+    position: fixed; /* Screen par chipka rahega */
+    bottom: 30px;    /* Neeche se 30px upar */
+    right: 30px;     /* Right se 30px left mein */
+    z-index: 1000;   /* Sabke upar dikhega */
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #007aff;
+    background-color: #ffffff; /* White background */
+    border: 1px solid #007aff;
+    padding: 10px 18px;
+    border-radius: 50px; /* Poora gol "pill" shape */
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Thodi shadow */
+}
+
+.nav-button:hover {
+    background-color: #007aff;
+    color: white;
+    transform: scale(1.05); /* Hover par thoda bada */
+}
+
+/* Jab music 'play' ho */
+.nav-button.playing {
+    background-color: #ff453a; /* Laal (Pause) */
+    border-color: #ff453a;
+    color: white;
+}
+
+.nav-button.playing:hover {
+    background-color: #d9362d; /* Darker red */
+    transform: scale(1.05);
+}

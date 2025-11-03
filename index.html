@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cap Image Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay loop muted playsinline id="bgVideo">
+        <source src="123.mp4" type="video/mp4">
+        Aapka browser video ko support nahi karta.
+    </video>
+
+    <nav style="height: 30px;">
+        <a href="https://x.com/re" class="text1" style="float: left;">Re protocol</a>
+        <a href="https://docs.re.xyz/" style="float: right;"><b>Docs</b></a>
+        <a href="https://discord.gg/reprotocol" style="float: right;"><b>Re discord</b></a>
+
+    
+    </nav>
+
+    <div class="container">
+        <h1>{Re}al Feasibility</h1>
+
+        
+        
+        <div class="controls">
+            <label for="uploader" style="margin-bottom: 50px;">upload your Image</label>
+            <input type="file" id="uploader">
+            
+        </div>
+
+        <div class="controls">
+            <button id="addCap">Add Re Cap</button>
+            <button id="downloadBtn">Download Image</button>
+        </div>
+
+        <div class="editor-area">
+            <canvas id="editorCanvas"></canvas>
+        </div>
+
+        <h2>our {Re}al </h2>
+        <div id="gallery" class="gallery-container">
+            </div>
+
+            <button id="playPauseBtn" class="nav-button">Play Music</button>
+    </div>
+    <audio id="backgroundMusic" src="bachground-music copy.mp3" loop></audio>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.0/fabric.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
